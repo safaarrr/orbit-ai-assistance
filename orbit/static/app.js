@@ -98,7 +98,7 @@ async function sendMessage(message) {
     conversationHistory.push({ role: "assistant", content: data.reply });
     addBubble(data.reply, "violet");
     assistantState.textContent = "I'm here when you need me.";
-    assistantHint.textContent = "The interface is connected. AI model setup is still pending.";
+    assistantHint.textContent = "Violet is ready to help. What would you like to do next?";
     speakReply(data.reply);
   } catch (error) {
     addBubble(error.message || "I couldn't reach the Violet backend. Check that the server is running.", "violet");
