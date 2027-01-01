@@ -51,3 +51,9 @@ footer{display:flex;justify-content:space-between;gap:12px;margin-top:auto;paddi
 .voice-output-button{padding:11px 14px;border:1px solid rgba(194,155,238,.17);border-radius:999px;background:rgba(255,255,255,.035);color:#b9a8ca;font:700 8px "DM Sans";letter-spacing:1.1px;cursor:pointer}
 .voice-output-button:hover{border-color:rgba(208,174,255,.4);color:#eadcff}
 .voice-output-button[aria-pressed="false"]{color:#82778c;background:rgba(10,8,14,.35)}
+
+.voice-picker-label{margin-top:12px;color:#a895bd;font-size:8px;font-weight:700;letter-spacing:1.5px}
+.voice-picker{width:min(280px,90%);margin-top:6px;padding:9px 12px;border:1px solid rgba(194,155,238,.2);border-radius:10px;background:#21172d;color:#e8dcf5;font:11px "DM Sans";outline:none}
+.voice-picker:focus{border-color:rgba(208,174,255,.65);box-shadow:0 0 0 3px rgba(153,99,207,.12)}
+.voice-picker option{background:#21172d;color:#e8dcf5}
+.voice-note{max-width:420px;line-height:1.5}
