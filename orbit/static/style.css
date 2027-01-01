@@ -46,3 +46,8 @@ footer{display:flex;justify-content:space-between;gap:12px;margin-top:auto;paddi
 @keyframes breathe{0%,100%{transform:scale(.97);filter:saturate(.9)}50%{transform:scale(1.04);filter:saturate(1.2)}}
 @media(max-width:760px){.app-shell{grid-template-columns:1fr;padding:12px;gap:12px}.sidebar{min-height:0;padding:13px 15px;border-radius:18px}.brand{padding:0}.brand-mark{width:37px;height:37px}.sidebar .side-label,.sidebar .nav-item,.sidebar-bottom{display:none}.main-panel{padding:5px 2px 0}.topbar{padding:9px 5px}.hero{min-height:340px}.core-wrap{transform:scale(.9)}.activity{padding:17px 14px 12px}.top-status{font-size:8px}footer{padding:0 4px 12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+.voice-controls{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.voice-output-button{padding:11px 14px;border:1px solid rgba(194,155,238,.17);border-radius:999px;background:rgba(255,255,255,.035);color:#b9a8ca;font:700 8px "DM Sans";letter-spacing:1.1px;cursor:pointer}
+.voice-output-button:hover{border-color:rgba(208,174,255,.4);color:#eadcff}
+.voice-output-button[aria-pressed="false"]{color:#82778c;background:rgba(10,8,14,.35)}
