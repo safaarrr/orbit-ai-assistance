@@ -11,6 +11,7 @@ const voiceNote = document.querySelector("#voice-note");
 const coreWrap = document.querySelector("#core-wrap");
 
 let voiceOutputEnabled = true;
+const conversationHistory = [];
 let availableVoices = [];
 let selectedVoice = null;
 
@@ -86,18 +87,23 @@ async function sendMessage(message) {
     const response = await fetch("/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ message: message.trim() })
+      body: JSON.stringify({ message: message.trim(), history: conversationHistory.slice(-20) })
     });
-    if (!response.ok) throw new Error("Server returned " + response.status);
+    if (!response.ok) {
+      const problem = await response.json().catch(() => ({}));
+      throw new Error(problem.detail || ("Server returned " + response.status));
+    }
     const data = await response.json();
+    conversationHistory.push({ role: "user", content: message.trim() });
+    conversationHistory.push({ role: "assistant", content: data.reply });
     addBubble(data.reply, "violet");
     assistantState.textContent = "I'm here when you need me.";
     assistantHint.textContent = "The interface is connected. AI model setup is still pending.";
     speakReply(data.reply);
   } catch (error) {
-    addBubble("I couldn't reach the Violet backend. Check that the server is running.", "violet");
+    addBubble(error.message || "I couldn't reach the Violet backend. Check that the server is running.", "violet");
     assistantState.textContent = "Connection interrupted.";
-    assistantHint.textContent = "Please check the local backend.";
+    assistantHint.textContent = "Check the message in the conversation for the next step.";
   } finally {
     coreWrap.classList.remove("working");
     button.disabled = false;
