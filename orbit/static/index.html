@@ -3,31 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10121a">
-  <title>Orbit — Personal Assistant</title>
+  <meta name="theme-color" content="#100b18">
+  <title>Violet — Personal AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <main class="shell">
-    <header>
-      <div class="mark">O</div>
-      <div><h1>Orbit</h1><p>Your personal AI assistant</p></div>
-      <span class="status"><i></i> Backend connected</span>
-    </header>
-    <section class="intro">
-      <p class="eyebrow">PERSONAL COMMAND CENTER</p>
-      <h2>How can I help?</h2>
-      <p>Chat is connected. Voice and real device actions will be added in later milestones.</p>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="app-shell">
+    <aside class="sidebar glass-panel">
+      <a class="brand" href="/" aria-label="Violet home">
+        <span class="brand-mark">V</span>
+        <span class="brand-name">violet<span>.</span><small>PERSONAL INTELLIGENCE</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" type="button"><span class="nav-icon">◈</span> Assistant</button>
+      <button class="nav-item" type="button" disabled title="Coming in a later milestone"><span class="nav-icon">⌁</span> Memory <small>SOON</small></button>
+      <button class="nav-item" type="button" disabled title="Coming in a later milestone"><span class="nav-icon">▦</span> Automations <small>SOON</small></button>
+      <div class="sidebar-bottom">
+        <div class="connection"><i></i><span>Local backend connected</span></div>
+        <div class="version">VIOLET · BUILD 0.2</div>
+      </div>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <div><span class="eyebrow">PERSONAL COMMAND CENTER</span><h1>Good evening.</h1></div>
+        <div class="top-status"><span class="status-dot"></span> SYSTEM READY</div>
+      </header>
+
+      <section class="hero">
+        <div class="core-wrap" id="core-wrap">
+          <div class="core-ring ring-outer"></div>
+          <div class="core-ring ring-middle"></div>
+          <div class="core-ring ring-inner"></div>
+          <div class="core-orb"><span>V</span></div>
+          <div class="core-glow"></div>
+        </div>
+        <div class="assistant-state" id="assistant-state">I'm here when you need me.</div>
+        <p class="assistant-hint" id="assistant-hint">Your personal assistant, ready to listen.</p>
+        <button class="voice-button" id="voice-button" type="button" aria-label="Start voice input"><span class="mic-symbol">◖</span><span id="voice-label">START SPEAKING</span></button>
+        <p class="voice-note" id="voice-note">Voice input uses your browser's speech recognition when supported.</p>
+      </section>
+
+      <section class="activity glass-panel">
+        <div class="activity-heading"><div><span class="eyebrow">CONVERSATION</span><h2>Talk to Violet</h2></div><span class="live-tag"><i></i> LOCAL SESSION</span></div>
+        <div id="conversation" class="conversation" aria-live="polite">
+          <div class="welcome-message"><span class="message-avatar">V</span><div><strong>Violet</strong><p>Hello. I'm Violet. What would you like to work on?</p></div></div>
+        </div>
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="message">Message Violet</label>
+          <input id="message" name="message" placeholder="Write a message..." maxlength="4000" autocomplete="off" required>
+          <button type="submit" id="send-button">Send <span>↗</span></button>
+        </form>
+        <div class="disclaimer">AI model connection is the next milestone. No device actions are enabled yet.</div>
+      </section>
+      <footer><span>VIOLET</span><span>Designed to feel personal. Built to work responsibly.</span></footer>
     </section>
-    <section id="conversation" class="conversation" aria-live="polite">
-      <div class="bubble orbit">Hello. I'm Orbit. What would you like to work on?</div>
-    </section>
-    <form id="chat-form">
-      <label class="sr-only" for="message">Message Orbit</label>
-      <input id="message" name="message" placeholder="Message Orbit…" maxlength="4000" autocomplete="off" required>
-      <button type="submit">Send</button>
-    </form>
-    <footer>Orbit 0.1 · Local development build</footer>
   </main>
   <script src="/static/app.js"></script>
 </body>
