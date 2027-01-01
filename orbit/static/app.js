@@ -46,7 +46,7 @@ function loadVoices() {
   });
   const preferred = preferredFemaleVoice(availableVoices);
   const preferredIndex = preferred ? availableVoices.indexOf(preferred) : 0;
-  const previousVoice = availableVoices[Number(previous)];
+  const previousVoice = previous !== "" ? availableVoices[Number(previous)] : null;
   const previousIndex = previousVoice ? availableVoices.indexOf(previousVoice) : -1;
   selectedVoice = previousIndex >= 0 ? previousVoice : preferred;
   voicePicker.value = String(previousIndex >= 0 ? previousIndex : preferredIndex);
