@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10121a">
+  <title>Orbit — Personal Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark">O</div>
+      <div><h1>Orbit</h1><p>Your personal AI assistant</p></div>
+      <span class="status"><i></i> Backend connected</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">PERSONAL COMMAND CENTER</p>
+      <h2>How can I help?</h2>
+      <p>Chat is connected. Voice and real device actions will be added in later milestones.</p>
+    </section>
+    <section id="conversation" class="conversation" aria-live="polite">
+      <div class="bubble orbit">Hello. I'm Orbit. What would you like to work on?</div>
+    </section>
+    <form id="chat-form">
+      <label class="sr-only" for="message">Message Orbit</label>
+      <input id="message" name="message" placeholder="Message Orbit…" maxlength="4000" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+    <footer>Orbit 0.1 · Local development build</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
