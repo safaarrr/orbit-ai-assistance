@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parent
 
-app = FastAPI(title="Orbit", version="0.1.0")
+app = FastAPI(title="Violet", version="0.2.0")
 app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
 
 
@@ -17,7 +17,7 @@ class ChatRequest(BaseModel):
 
 @app.get("/health")
 async def health():
-    return {"status": "ok", "assistant": "Orbit", "version": "0.1.0"}
+    return {"status": "ok", "assistant": "Violet", "version": "0.2.0"}
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -27,12 +27,12 @@ async def home():
 
 @app.post("/api/chat")
 async def chat(request: ChatRequest):
-    # Placeholder until a model provider is configured.
-    # Do not pretend an action was performed when it was not.
+    # The model provider will be connected in the next milestone.
+    # Be transparent: do not pretend an AI response or action happened.
     return {
         "reply": (
-            "Orbit is online. The chat interface is connected, but the AI "
-            "model is not configured yet. Your message was: "
+            "Violet is online. The interface is connected, but the AI model "
+            "has not been configured yet. I received your message: "
             + request.message
         ),
         "actions_performed": [],
