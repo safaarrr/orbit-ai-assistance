@@ -1,0 +1,20 @@
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,sans-serif;background:#10121a;color:#f4f5fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#34345d 0,transparent 55%),#10121a}
+.shell{width:min(760px,100% - 32px);min-height:100vh;margin:auto;padding:28px 0;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:13px;border-bottom:1px solid #2b2e3b;padding-bottom:20px}
+.mark{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#8a7cff,#49c7d9);font-size:24px;font-weight:800;color:#10121a}
+h1{font-size:18px;margin:0}header p,footer,.intro>p:last-child{color:#a4a8ba;margin:4px 0 0;font-size:13px}
+.status{margin-left:auto;color:#a4d9c0;font-size:12px}.status i{display:inline-block;width:7px;height:7px;background:#55d69e;border-radius:50%;margin-right:6px}
+.intro{padding:52px 0 22px}.eyebrow{font-size:11px;letter-spacing:2px;color:#9b91ff;font-weight:700}
+h2{font-size:clamp(30px,7vw,44px);margin:12px 0}
+.conversation{flex:1;min-height:220px;display:flex;flex-direction:column;gap:12px;padding:18px 0}
+.bubble{max-width:88%;padding:14px 16px;border-radius:17px;line-height:1.5;font-size:14px;white-space:pre-wrap}
+.orbit{align-self:flex-start;background:#222637;border:1px solid #34394d}
+.user{align-self:flex-end;background:#5146a8}
+form{display:flex;gap:10px;padding:10px;background:#1b1e2b;border:1px solid #34394d;border-radius:16px}
+input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:white;padding:8px;font-size:15px}
+button{border:0;border-radius:11px;padding:11px 18px;background:#9285ff;color:#10121a;font-weight:750;cursor:pointer}
+button:disabled{opacity:.5}footer{text-align:center;padding:20px 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:520px){.shell{width:calc(100% - 24px);padding-top:16px}.intro{padding-top:38px}.status{font-size:0}.status i{width:9px;height:9px}}
