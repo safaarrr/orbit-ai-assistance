@@ -25,30 +25,27 @@
       <button class="nav-item" type="button" disabled title="Coming in a later milestone"><span class="nav-icon">▦</span> Automations <small>SOON</small></button>
       <div class="sidebar-bottom">
         <div class="connection"><i></i><span>Local backend connected</span></div>
-        <div class="version">VIOLET · BUILD 0.2</div>
+        <div class="version">VIOLET · BUILD 0.3</div>
       </div>
     </aside>
-
     <section class="main-panel">
       <header class="topbar">
         <div><span class="eyebrow">PERSONAL COMMAND CENTER</span><h1>Good evening.</h1></div>
         <div class="top-status"><span class="status-dot"></span> SYSTEM READY</div>
       </header>
-
       <section class="hero">
         <div class="core-wrap" id="core-wrap">
-          <div class="core-ring ring-outer"></div>
-          <div class="core-ring ring-middle"></div>
-          <div class="core-ring ring-inner"></div>
-          <div class="core-orb"><span>V</span></div>
-          <div class="core-glow"></div>
+          <div class="core-ring ring-outer"></div><div class="core-ring ring-middle"></div><div class="core-ring ring-inner"></div>
+          <div class="core-orb"><span>V</span></div><div class="core-glow"></div>
         </div>
         <div class="assistant-state" id="assistant-state">I'm here when you need me.</div>
         <p class="assistant-hint" id="assistant-hint">Your personal assistant, ready to listen.</p>
-        <button class="voice-button" id="voice-button" type="button" aria-label="Start voice input"><span class="mic-symbol">◖</span><span id="voice-label">START SPEAKING</span></button>
-        <p class="voice-note" id="voice-note">Voice input uses your browser's speech recognition when supported.</p>
+        <div class="voice-controls">
+          <button class="voice-button" id="voice-button" type="button" aria-label="Start voice input"><span class="mic-symbol">◖</span><span id="voice-label">START SPEAKING</span></button>
+          <button class="voice-output-button" id="voice-output-button" type="button" aria-pressed="true">VOICE REPLIES ON</button>
+        </div>
+        <p class="voice-note" id="voice-note">Tap Start Speaking to use your microphone. Violet can read replies aloud.</p>
       </section>
-
       <section class="activity glass-panel">
         <div class="activity-heading"><div><span class="eyebrow">CONVERSATION</span><h2>Talk to Violet</h2></div><span class="live-tag"><i></i> LOCAL SESSION</span></div>
         <div id="conversation" class="conversation" aria-live="polite">
@@ -59,7 +56,7 @@
           <input id="message" name="message" placeholder="Write a message..." maxlength="4000" autocomplete="off" required>
           <button type="submit" id="send-button">Send <span>↗</span></button>
         </form>
-        <div class="disclaimer">AI model connection is the next milestone. No device actions are enabled yet.</div>
+        <div class="disclaimer">Voice input and spoken placeholder replies are enabled. AI model connection is still pending.</div>
       </section>
       <footer><span>VIOLET</span><span>Designed to feel personal. Built to work responsibly.</span></footer>
     </section>
