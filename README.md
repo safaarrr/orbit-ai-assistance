@@ -19,8 +19,8 @@ pip install -r requirements.txt
 Create the models folder and download the two Kokoro files:
 ```bash
 mkdir -p models
-curl -L "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files/kokoro-v1.0.onnx" -o models/kokoro-v1.0.onnx
-curl -L "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files/voices-v1.0.bin" -o models/voices-v1.0.bin
+curl -L "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx" -o models/kokoro-v1.0.onnx
+curl -L "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin" -o models/voices-v1.0.bin
 ```
 Violet uses the fixed Kokoro voice ID `af_heart`. There is no browser voice picker and no system voice fallback. Change `VIOLET_VOICE` in `.env` only if you deliberately want a different single voice.
 
