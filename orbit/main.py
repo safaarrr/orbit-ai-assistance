@@ -23,7 +23,7 @@ DB_PATH = Path(os.getenv("VIOLET_DB_PATH", str(ROOT.parent / "violet_memory.db")
 KOKORO_MODEL = Path(os.getenv("KOKORO_MODEL", str(ROOT.parent / "models" / "kokoro-v1.0.onnx")))
 KOKORO_VOICES = Path(os.getenv("KOKORO_VOICES", str(ROOT.parent / "models" / "voices-v1.0.bin")))
 VIOLET_VOICE = os.getenv("VIOLET_VOICE", "af_heart")
-WHISPER_MODEL = os.getenv("WHISPER_MODEL", "small")
+WHISPER_MODEL = os.getenv("WHISPER_MODEL", "base")
 
 SYSTEM_INSTRUCTIONS = """You are Violet, the user's personal AI companion.
 IDENTITY: Your name is Violet. You have a warm, naturally feminine conversational presence. Never introduce yourself as Qwen, an AI model, or a product unless directly asked what powers you. You are thoughtful, emotionally perceptive, curious, quietly confident, and friendly.
